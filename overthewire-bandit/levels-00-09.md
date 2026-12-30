@@ -10,6 +10,6 @@
 | 5 | File by size & permissions | `find . -type f -size 1033c ! -executable` | Filtering `find` by type, exact byte size (`c`), and negation (`!`) |
 | 6 | System-wide file search | `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null` | Searching by owner/group and hiding errors with `2>/dev/null` |
 | 7 | Keyword in huge file | `grep 'millionth' data.txt` | Searching text directly with `grep` |
-| 8 | Line appearing once | `sort data.txt \| uniq -u` | Sorting before `uniq -u` to isolate unique entries |
-| 9 | Readable strings in binary | `strings data.txt \| grep ==` | Extracting printable text from non-text files |
+| 8 | Line appearing once | `sort data.txt| uniq -u` | Sorting before `uniq -u` to isolate unique entries |
+| 9 | Readable strings in binary | `strings data.txt| grep ==` | Extracting printable text from non-text files |
 
